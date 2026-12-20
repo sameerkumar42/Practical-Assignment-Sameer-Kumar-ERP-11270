@@ -1,0 +1,20 @@
+2026-12-20 09:00:00 INFO Server started successfully
+2026-12-20 09:01:00 INFO User logged in
+2026-12-20 09:02:00 WARNING High memory usage
+2026-12-20 09:03:00 ERROR Database connection failed
+2026-12-20 09:04:00 INFO Request processed
+2026-12-20 09:05:00 INFO User logged out
+2026-12-20 09:06:00 WARNING Disk space is low
+2026-12-20 09:07:00 ERROR File not found
+2026-12-20 09:08:00 INFO Server running normally
+2026-12-20 09:09:00 INFO Request received
+2026-12-20 09:10:00 WARNING Slow network detected
+2026-12-20 09:11:00 ERROR Server timeout occurred
+2026-12-20 09:12:00 INFO Database connected
+2026-12-20 09:13:00 INFO User logged in
+2026-12-20 09:14:00 ERROR Login failed
+2026-12-20 09:15:00 WARNING CPU usage is high
+2026-12-20 09:16:00 INFO Backup completed
+2026-12-20 09:17:00 ERROR Database error occurred
+2026-12-20 09:18:00 INFO Server running
+2026-12-20 09:19:00 WARNING Memory usage is high
